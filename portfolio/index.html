@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hadrian — Creative Technologist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- Noise overlay -->
+  <div class="noise"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <a href="#" class="nav-logo">H.</a>
+    <div class="nav-links">
+      <a href="#work" class="nav-link">Work</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </div>
+    <a href="#contact" class="nav-cta">Let's Talk</a>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-label reveal-up">
+        <span class="dot"></span>Creative Technologist · AI Builder · Malaysia
+      </div>
+
+      <h1 class="hero-title">
+        <span class="title-line reveal-up" style="--delay:.1s">I Build</span>
+        <span class="title-line reveal-up accent" style="--delay:.2s">Intelligent</span>
+        <span class="title-line reveal-up" style="--delay:.3s">Experiences.</span>
+      </h1>
+
+      <p class="hero-sub reveal-up" style="--delay:.45s">
+        Designing at the intersection of artificial intelligence,<br />
+        cinematic storytelling and human-centred product craft.
+      </p>
+
+      <div class="hero-actions reveal-up" style="--delay:.6s">
+        <a href="#work" class="btn btn-primary">View Selected Work</a>
+        <a href="#about" class="btn btn-ghost">About Me</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <span class="scroll-line"></span>
+      <span class="scroll-text">Scroll</span>
+    </div>
+
+    <div class="hero-counter">
+      <div class="counter-item">
+        <span class="counter-num" data-target="50">0</span><span>+</span>
+        <span class="counter-label">AI Projects</span>
+      </div>
+      <div class="counter-item">
+        <span class="counter-num" data-target="12">0</span><span>+</span>
+        <span class="counter-label">Industries</span>
+      </div>
+      <div class="counter-item">
+        <span class="counter-num" data-target="5">0</span><span>+</span>
+        <span class="counter-label">Years Exp.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── MARQUEE ── -->
+  <div class="marquee-wrap">
+    <div class="marquee">
+      <span>AI Agents &nbsp;·&nbsp; Generative Design &nbsp;·&nbsp; LangGraph &nbsp;·&nbsp; CrewAI &nbsp;·&nbsp; Product Strategy &nbsp;·&nbsp; UX Research &nbsp;·&nbsp; Full-Stack &nbsp;·&nbsp; LLM Engineering &nbsp;·&nbsp;</span>
+      <span aria-hidden="true">AI Agents &nbsp;·&nbsp; Generative Design &nbsp;·&nbsp; LangGraph &nbsp;·&nbsp; CrewAI &nbsp;·&nbsp; Product Strategy &nbsp;·&nbsp; UX Research &nbsp;·&nbsp; Full-Stack &nbsp;·&nbsp; LLM Engineering &nbsp;·&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- ── WORK ── -->
+  <section class="work" id="work">
+    <div class="section-header">
+      <span class="section-tag reveal-up">Selected Work</span>
+      <h2 class="section-title reveal-up">Projects that <br /><em>move people.</em></h2>
+    </div>
+
+    <div class="projects-grid">
+
+      <article class="project-card featured reveal-card" data-index="01">
+        <div class="project-img" style="background:linear-gradient(135deg,#1a1a2e 0%,#16213e 50%,#0f3460 100%)">
+          <div class="project-img-inner">
+            <div class="ai-visual">
+              <div class="ai-node"></div><div class="ai-node"></div><div class="ai-node"></div>
+              <div class="ai-line"></div><div class="ai-line"></div>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <span class="project-num">01</span>
+          <div>
+            <h3 class="project-title">500 AI Agent Usecases</h3>
+            <p class="project-desc">A curated atlas of real-world AI agent deployments spanning healthcare, finance, retail and beyond. Reference architecture for builders worldwide.</p>
+            <div class="project-tags">
+              <span class="tag">AI Agents</span>
+              <span class="tag">Research</span>
+              <span class="tag">Open Source</span>
+            </div>
+          </div>
+          <a href="https://github.com/silvere27/500-ai-agents-projects" class="project-link" target="_blank" rel="noopener">
+            View Project <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 13L13 3M13 3H6M13 3V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <article class="project-card reveal-card" data-index="02">
+        <div class="project-img" style="background:linear-gradient(135deg,#0d0d0d 0%,#1a0a2e 100%)">
+          <div class="project-img-inner">
+            <div class="finance-visual">
+              <div class="bar" style="--h:60%"></div>
+              <div class="bar" style="--h:85%"></div>
+              <div class="bar" style="--h:45%"></div>
+              <div class="bar" style="--h:92%"></div>
+              <div class="bar" style="--h:70%"></div>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <span class="project-num">02</span>
+          <div>
+            <h3 class="project-title">Autonomous Trading Agent</h3>
+            <p class="project-desc">Real-time market analysis and execution system powered by multi-agent orchestration with LangGraph and live data feeds.</p>
+            <div class="project-tags">
+              <span class="tag">Finance</span>
+              <span class="tag">LangGraph</span>
+              <span class="tag">Real-time</span>
+            </div>
+          </div>
+          <a href="#" class="project-link">
+            Case Study <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 13L13 3M13 3H6M13 3V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <article class="project-card reveal-card" data-index="03">
+        <div class="project-img" style="background:linear-gradient(135deg,#0a1628 0%,#1e3a5f 100%)">
+          <div class="project-img-inner">
+            <div class="chat-visual">
+              <div class="chat-bubble left"></div>
+              <div class="chat-bubble right"></div>
+              <div class="chat-bubble left small"></div>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <span class="project-num">03</span>
+          <div>
+            <h3 class="project-title">24/7 AI Support Engine</h3>
+            <p class="project-desc">Enterprise-grade customer service automation with contextual memory, escalation routing and sentiment analysis built on CrewAI.</p>
+            <div class="project-tags">
+              <span class="tag">CrewAI</span>
+              <span class="tag">NLP</span>
+              <span class="tag">Enterprise</span>
+            </div>
+          </div>
+          <a href="#" class="project-link">
+            Case Study <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 13L13 3M13 3H6M13 3V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <article class="project-card reveal-card" data-index="04">
+        <div class="project-img" style="background:linear-gradient(135deg,#1a1200 0%,#3d2b00 100%)">
+          <div class="project-img-inner">
+            <div class="doc-visual">
+              <div class="doc-line"></div>
+              <div class="doc-line short"></div>
+              <div class="doc-line"></div>
+              <div class="doc-line medium"></div>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <span class="project-num">04</span>
+          <div>
+            <h3 class="project-title">Legal Document AI</h3>
+            <p class="project-desc">Automated contract review pipeline that highlights risk clauses, extracts obligations and generates plain-language summaries at scale.</p>
+            <div class="project-tags">
+              <span class="tag">Legal Tech</span>
+              <span class="tag">RAG</span>
+              <span class="tag">Agno</span>
+            </div>
+          </div>
+          <a href="#" class="project-link">
+            Case Study <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 13L13 3M13 3H6M13 3V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section class="about" id="about">
+    <div class="about-inner">
+      <div class="about-left">
+        <span class="section-tag reveal-up">About</span>
+        <h2 class="about-title reveal-up">
+          Builder.<br />Thinker.<br /><em>Maker.</em>
+        </h2>
+        <div class="about-image reveal-up">
+          <div class="image-placeholder">
+            <span>H</span>
+          </div>
+          <div class="image-frame"></div>
+        </div>
+      </div>
+
+      <div class="about-right">
+        <p class="about-body reveal-up">
+          I'm Hadrian — a creative technologist based in Malaysia obsessed with the space where artificial intelligence meets human experience.
+        </p>
+        <p class="about-body reveal-up" style="--delay:.1s">
+          For the past 5+ years I've been shipping AI-native products, orchestrating multi-agent systems, and helping teams build the kind of software that genuinely changes how people work and think.
+        </p>
+        <p class="about-body reveal-up" style="--delay:.2s">
+          I believe great technology should feel cinematic — purposeful, immersive, and impossible to ignore.
+        </p>
+
+        <div class="about-skills reveal-up" style="--delay:.3s">
+          <div class="skill-group">
+            <span class="skill-category">Frameworks</span>
+            <div class="skill-list">
+              <span class="skill-pill">LangGraph</span>
+              <span class="skill-pill">CrewAI</span>
+              <span class="skill-pill">Agno</span>
+              <span class="skill-pill">AutoGen</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <span class="skill-category">Stack</span>
+            <div class="skill-list">
+              <span class="skill-pill">Python</span>
+              <span class="skill-pill">TypeScript</span>
+              <span class="skill-pill">React</span>
+              <span class="skill-pill">Next.js</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <span class="skill-category">Craft</span>
+            <div class="skill-list">
+              <span class="skill-pill">Product Design</span>
+              <span class="skill-pill">UX Research</span>
+              <span class="skill-pill">System Design</span>
+            </div>
+          </div>
+        </div>
+
+        <a href="#contact" class="btn btn-primary reveal-up" style="--delay:.4s">Get In Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SERVICES ── -->
+  <section class="services">
+    <div class="section-header">
+      <span class="section-tag reveal-up">What I Do</span>
+      <h2 class="section-title reveal-up">Expertise that<br /><em>delivers.</em></h2>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card reveal-up" style="--delay:.0s">
+        <div class="service-icon">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="6" stroke="currentColor" stroke-width="1.5"/><circle cx="6" cy="8" r="3" stroke="currentColor" stroke-width="1.5"/><circle cx="26" cy="8" r="3" stroke="currentColor" stroke-width="1.5"/><circle cx="6" cy="24" r="3" stroke="currentColor" stroke-width="1.5"/><circle cx="26" cy="24" r="3" stroke="currentColor" stroke-width="1.5"/><line x1="9" y1="9" x2="13" y2="13" stroke="currentColor" stroke-width="1.5"/><line x1="23" y1="9" x2="19" y2="13" stroke="currentColor" stroke-width="1.5"/><line x1="9" y1="23" x2="13" y2="19" stroke="currentColor" stroke-width="1.5"/><line x1="23" y1="23" x2="19" y2="19" stroke="currentColor" stroke-width="1.5"/></svg>
+        </div>
+        <h3 class="service-title">AI Agent Systems</h3>
+        <p class="service-desc">Design and build multi-agent architectures that solve real business problems — from orchestration to memory to tool use.</p>
+      </div>
+
+      <div class="service-card reveal-up" style="--delay:.1s">
+        <div class="service-icon">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect x="4" y="4" width="24" height="24" rx="4" stroke="currentColor" stroke-width="1.5"/><path d="M10 16h12M16 10v12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </div>
+        <h3 class="service-title">Product Strategy</h3>
+        <p class="service-desc">Translate complex AI capabilities into clear user value. From 0→1 discovery through to scalable product roadmaps.</p>
+      </div>
+
+      <div class="service-card reveal-up" style="--delay:.2s">
+        <div class="service-icon">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M6 26L16 6l10 20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 20h14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </div>
+        <h3 class="service-title">LLM Engineering</h3>
+        <p class="service-desc">Prompt engineering, RAG pipelines, fine-tuning strategies and evaluation frameworks that keep models sharp in production.</p>
+      </div>
+
+      <div class="service-card reveal-up" style="--delay:.3s">
+        <div class="service-icon">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect x="3" y="8" width="26" height="16" rx="3" stroke="currentColor" stroke-width="1.5"/><path d="M10 14l3 3-3 3M16 20h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3 class="service-title">Full-Stack Development</h3>
+        <p class="service-desc">End-to-end implementation from API design to polished UI — built fast, built right, built to scale.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <div class="contact-content">
+        <span class="section-tag reveal-up">Contact</span>
+        <h2 class="contact-title reveal-up">
+          Ready to build<br />something <em>bold</em>?
+        </h2>
+        <p class="contact-sub reveal-up">
+          Whether you have a project in mind, want to collaborate, or just want to talk AI — my inbox is always open.
+        </p>
+        <a href="mailto:hello@hadrian.my" class="contact-email reveal-up">
+          hello@hadrian.my
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 16L16 4M16 4H8M16 4V12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+
+        <div class="contact-socials reveal-up" style="--delay:.2s">
+          <a href="https://github.com/silvere27" class="social-link" target="_blank" rel="noopener">GitHub</a>
+          <a href="#" class="social-link">LinkedIn</a>
+          <a href="#" class="social-link">Twitter</a>
+        </div>
+      </div>
+
+      <div class="contact-cta reveal-up" style="--delay:.1s">
+        <div class="cta-card">
+          <span class="cta-available">
+            <span class="available-dot"></span>Available for projects
+          </span>
+          <p class="cta-text">Currently accepting freelance & consulting engagements for Q3 2026.</p>
+          <a href="mailto:hello@hadrian.my" class="btn btn-primary" style="width:100%;justify-content:center">Start a Conversation</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-logo">H.</span>
+      <span class="footer-copy">© 2026 Hadrian · hadrian.my · Crafted with intention.</span>
+      <a href="#hero" class="footer-top">
+        Back to top
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 13V3M3 8l5-5 5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
