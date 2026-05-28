@@ -6,355 +6,546 @@
   <title>Hadrian — Creative Technologist</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <!-- Custom cursor -->
-  <div class="cursor" id="cursor"></div>
-  <div class="cursor-dot" id="cursorDot"></div>
-
-  <!-- Noise overlay -->
-  <div class="noise"></div>
-
-  <!-- Navigation -->
-  <nav class="nav" id="nav">
-    <a href="#" class="nav-logo">H.</a>
-    <div class="nav-links">
-      <a href="#work" class="nav-link">Work</a>
-      <a href="#about" class="nav-link">About</a>
-      <a href="#contact" class="nav-link">Contact</a>
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <div class="loader-bar" id="loaderBar"></div>
+    <div class="loader-content">
+      <span class="loader-name" id="loaderName">HADRIAN</span>
+      <span class="loader-pct" id="loaderPct">000</span>
     </div>
-    <a href="#contact" class="nav-cta">Let's Talk</a>
+    <div class="loader-lines">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+
+  <!-- Cursor -->
+  <div class="cursor-ring" id="cursorRing"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-label" id="cursorLabel">VIEW</div>
+
+  <!-- Scanlines -->
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <!-- ── NAV ── -->
+  <nav class="nav" id="nav">
+    <a href="#hero" class="nav-logo">
+      <span class="logo-h">H</span><span class="logo-dot">.</span>
+    </a>
+    <div class="nav-center" id="navTitle"></div>
+    <div class="nav-right">
+      <div class="nav-links">
+        <a href="#work" class="nav-link" data-num="01">Work</a>
+        <a href="#about" class="nav-link" data-num="02">About</a>
+        <a href="#contact" class="nav-link" data-num="03">Contact</a>
+      </div>
+      <a href="mailto:hello@hadrian.my" class="nav-hire">
+        <span class="hire-dot"></span>Available
+      </a>
+    </div>
   </nav>
 
   <!-- ── HERO ── -->
   <section class="hero" id="hero">
-    <div class="hero-bg">
-      <div class="hero-grid"></div>
-    </div>
 
-    <div class="hero-content">
-      <div class="hero-label reveal-up">
-        <span class="dot"></span>Creative Technologist · AI Builder · Malaysia
+    <!-- Left panel -->
+    <div class="hero-left">
+      <div class="hero-meta">
+        <span class="hero-meta-item">
+          <span class="meta-key">LOC</span>
+          <span class="meta-val">Kuala Lumpur, MY</span>
+        </span>
+        <span class="hero-meta-item">
+          <span class="meta-key">YRS</span>
+          <span class="meta-val">05+</span>
+        </span>
+        <span class="hero-meta-item">
+          <span class="meta-key">SPC</span>
+          <span class="meta-val">AI Systems</span>
+        </span>
       </div>
 
-      <h1 class="hero-title">
-        <span class="title-line reveal-up" style="--delay:.1s">I Build</span>
-        <span class="title-line reveal-up accent" style="--delay:.2s">Intelligent</span>
-        <span class="title-line reveal-up" style="--delay:.3s">Experiences.</span>
-      </h1>
+      <div class="hero-title-wrap">
+        <h1 class="hero-title">
+          <span class="ht-line" data-word="CREATIVE">CREATIVE</span>
+          <span class="ht-line" data-word="TECH-">TECH-</span>
+          <span class="ht-line ht-outline" data-word="NOLOGIST">NOLOGIST</span>
+        </h1>
+      </div>
 
-      <p class="hero-sub reveal-up" style="--delay:.45s">
-        Designing at the intersection of artificial intelligence,<br />
-        cinematic storytelling and human-centred product craft.
-      </p>
+      <div class="hero-tagline">
+        <span class="tagline-bar"></span>
+        <p>Building AI-native products at the edge of human experience.</p>
+      </div>
 
-      <div class="hero-actions reveal-up" style="--delay:.6s">
-        <a href="#work" class="btn btn-primary">View Selected Work</a>
-        <a href="#about" class="btn btn-ghost">About Me</a>
+      <div class="hero-actions">
+        <a href="#work" class="btn-cine">
+          <span class="btn-cine-bg"></span>
+          <span class="btn-cine-text">Selected Work</span>
+          <svg class="btn-arrow" viewBox="0 0 24 24" fill="none"><path d="M5 19L19 5M19 5H9M19 5V15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </a>
+        <a href="#about" class="btn-ghost-cine">About Me</a>
       </div>
     </div>
 
+    <!-- Right panel — reel frame -->
+    <div class="hero-right">
+      <div class="reel-frame">
+        <div class="reel-border"></div>
+        <div class="reel-inner">
+          <div class="reel-content">
+            <div class="orbit-system">
+              <div class="orbit orbit-1">
+                <div class="orbit-node" style="--a:0deg"></div>
+                <div class="orbit-node" style="--a:120deg"></div>
+                <div class="orbit-node" style="--a:240deg"></div>
+              </div>
+              <div class="orbit orbit-2">
+                <div class="orbit-node" style="--a:60deg"></div>
+                <div class="orbit-node" style="--a:180deg"></div>
+              </div>
+              <div class="orbit-center">
+                <span>AI</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="reel-corner reel-corner--tl"></div>
+        <div class="reel-corner reel-corner--tr"></div>
+        <div class="reel-corner reel-corner--bl"></div>
+        <div class="reel-corner reel-corner--br"></div>
+        <div class="reel-label-left">HADRIAN.MY</div>
+        <div class="reel-label-right">© 2026</div>
+        <div class="reel-tc" id="timecode">00:00:00:00</div>
+        <div class="reel-rec"><span class="rec-dot"></span>LIVE</div>
+      </div>
+
+      <!-- Floating stats -->
+      <div class="stat-card stat-card--a">
+        <span class="stat-n" data-target="50">0</span><span class="stat-plus">+</span>
+        <span class="stat-l">AI Projects</span>
+      </div>
+      <div class="stat-card stat-card--b">
+        <span class="stat-n" data-target="12">0</span><span class="stat-plus">+</span>
+        <span class="stat-l">Industries</span>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
     <div class="hero-scroll">
-      <span class="scroll-line"></span>
-      <span class="scroll-text">Scroll</span>
-    </div>
-
-    <div class="hero-counter">
-      <div class="counter-item">
-        <span class="counter-num" data-target="50">0</span><span>+</span>
-        <span class="counter-label">AI Projects</span>
+      <div class="scroll-track">
+        <div class="scroll-thumb"></div>
       </div>
-      <div class="counter-item">
-        <span class="counter-num" data-target="12">0</span><span>+</span>
-        <span class="counter-label">Industries</span>
-      </div>
-      <div class="counter-item">
-        <span class="counter-num" data-target="5">0</span><span>+</span>
-        <span class="counter-label">Years Exp.</span>
-      </div>
+      <span>Scroll</span>
     </div>
   </section>
 
   <!-- ── MARQUEE ── -->
-  <div class="marquee-wrap">
-    <div class="marquee">
-      <span>AI Agents &nbsp;·&nbsp; Generative Design &nbsp;·&nbsp; LangGraph &nbsp;·&nbsp; CrewAI &nbsp;·&nbsp; Product Strategy &nbsp;·&nbsp; UX Research &nbsp;·&nbsp; Full-Stack &nbsp;·&nbsp; LLM Engineering &nbsp;·&nbsp;</span>
-      <span aria-hidden="true">AI Agents &nbsp;·&nbsp; Generative Design &nbsp;·&nbsp; LangGraph &nbsp;·&nbsp; CrewAI &nbsp;·&nbsp; Product Strategy &nbsp;·&nbsp; UX Research &nbsp;·&nbsp; Full-Stack &nbsp;·&nbsp; LLM Engineering &nbsp;·&nbsp;</span>
+  <div class="ticker">
+    <div class="ticker-inner">
+      <div class="ticker-track" id="tickerTrack">
+        <span>AI Agents</span><span class="sep">✦</span>
+        <span>LangGraph</span><span class="sep">✦</span>
+        <span>CrewAI</span><span class="sep">✦</span>
+        <span>Agno</span><span class="sep">✦</span>
+        <span>Product Strategy</span><span class="sep">✦</span>
+        <span>LLM Engineering</span><span class="sep">✦</span>
+        <span>UX Research</span><span class="sep">✦</span>
+        <span>Full-Stack Dev</span><span class="sep">✦</span>
+        <span>RAG Pipelines</span><span class="sep">✦</span>
+        <span>AutoGen</span><span class="sep">✦</span>
+        <span>AI Agents</span><span class="sep">✦</span>
+        <span>LangGraph</span><span class="sep">✦</span>
+        <span>CrewAI</span><span class="sep">✦</span>
+        <span>Agno</span><span class="sep">✦</span>
+        <span>Product Strategy</span><span class="sep">✦</span>
+        <span>LLM Engineering</span><span class="sep">✦</span>
+        <span>UX Research</span><span class="sep">✦</span>
+        <span>Full-Stack Dev</span><span class="sep">✦</span>
+        <span>RAG Pipelines</span><span class="sep">✦</span>
+        <span>AutoGen</span><span class="sep">✦</span>
+      </div>
     </div>
   </div>
 
   <!-- ── WORK ── -->
   <section class="work" id="work">
-    <div class="section-header">
-      <span class="section-tag reveal-up">Selected Work</span>
-      <h2 class="section-title reveal-up">Projects that <br /><em>move people.</em></h2>
+    <div class="work-header">
+      <div class="work-header-left">
+        <span class="eyebrow">/ 01 — Selected Work</span>
+        <h2 class="work-title">
+          Projects<br /><em>that ship.</em>
+        </h2>
+      </div>
+      <p class="work-desc">A selection of real-world AI systems, products and experiments that have made it into the wild.</p>
     </div>
 
-    <div class="projects-grid">
+    <!-- Horizontal scroll track -->
+    <div class="projects-track-wrap" id="projectsWrap">
+      <div class="projects-track" id="projectsTrack">
 
-      <article class="project-card featured reveal-card" data-index="01">
-        <div class="project-img" style="background:linear-gradient(135deg,#1a1a2e 0%,#16213e 50%,#0f3460 100%)">
-          <div class="project-img-inner">
-            <div class="ai-visual">
-              <div class="ai-node"></div><div class="ai-node"></div><div class="ai-node"></div>
-              <div class="ai-line"></div><div class="ai-line"></div>
+        <div class="proj" data-color="#0f1a2e">
+          <div class="proj-num">01</div>
+          <div class="proj-visual">
+            <div class="pv-agent">
+              <div class="pv-ring pv-ring--1"></div>
+              <div class="pv-ring pv-ring--2"></div>
+              <div class="pv-ring pv-ring--3"></div>
+              <div class="pv-core">500</div>
             </div>
           </div>
-        </div>
-        <div class="project-info">
-          <span class="project-num">01</span>
-          <div>
-            <h3 class="project-title">500 AI Agent Usecases</h3>
-            <p class="project-desc">A curated atlas of real-world AI agent deployments spanning healthcare, finance, retail and beyond. Reference architecture for builders worldwide.</p>
-            <div class="project-tags">
-              <span class="tag">AI Agents</span>
-              <span class="tag">Research</span>
-              <span class="tag">Open Source</span>
+          <div class="proj-body">
+            <span class="proj-cat">Research · Open Source</span>
+            <h3 class="proj-title">500 AI Agent<br />Usecases</h3>
+            <p class="proj-text">The definitive atlas of AI agent deployments. 500+ real-world patterns across healthcare, finance, retail, and beyond — curated for builders worldwide.</p>
+            <div class="proj-stack">
+              <span>Multi-Agent</span><span>Open Source</span><span>Documentation</span>
             </div>
+            <a href="https://github.com/silvere27/500-ai-agents-projects" target="_blank" rel="noopener" class="proj-link">
+              <span>View Project</span>
+              <svg viewBox="0 0 20 20" fill="none"><path d="M4 16L16 4M16 4H7M16 4V13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </a>
           </div>
-          <a href="https://github.com/silvere27/500-ai-agents-projects" class="project-link" target="_blank" rel="noopener">
-            View Project <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 13L13 3M13 3H6M13 3V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </a>
         </div>
-      </article>
 
-      <article class="project-card reveal-card" data-index="02">
-        <div class="project-img" style="background:linear-gradient(135deg,#0d0d0d 0%,#1a0a2e 100%)">
-          <div class="project-img-inner">
-            <div class="finance-visual">
-              <div class="bar" style="--h:60%"></div>
-              <div class="bar" style="--h:85%"></div>
-              <div class="bar" style="--h:45%"></div>
-              <div class="bar" style="--h:92%"></div>
-              <div class="bar" style="--h:70%"></div>
+        <div class="proj" data-color="#1a0f00">
+          <div class="proj-num">02</div>
+          <div class="proj-visual">
+            <div class="pv-finance">
+              <div class="pv-chart">
+                <svg viewBox="0 0 200 100" preserveAspectRatio="none">
+                  <polyline points="0,80 30,60 60,70 90,30 120,45 160,15 200,25" fill="none" stroke="#c9a84c" stroke-width="2"/>
+                  <polyline points="0,80 30,60 60,70 90,30 120,45 160,15 200,25 200,100 0,100" fill="rgba(201,168,76,0.08)"/>
+                </svg>
+              </div>
+              <div class="pv-ticker">NVDA +4.2%</div>
             </div>
           </div>
-        </div>
-        <div class="project-info">
-          <span class="project-num">02</span>
-          <div>
-            <h3 class="project-title">Autonomous Trading Agent</h3>
-            <p class="project-desc">Real-time market analysis and execution system powered by multi-agent orchestration with LangGraph and live data feeds.</p>
-            <div class="project-tags">
-              <span class="tag">Finance</span>
-              <span class="tag">LangGraph</span>
-              <span class="tag">Real-time</span>
+          <div class="proj-body">
+            <span class="proj-cat">Finance · Real-time</span>
+            <h3 class="proj-title">Autonomous<br />Trading Agent</h3>
+            <p class="proj-text">Multi-agent market analysis and execution system. Real-time data feeds, risk management, and LangGraph orchestration under the hood.</p>
+            <div class="proj-stack">
+              <span>LangGraph</span><span>Python</span><span>WebSockets</span>
             </div>
+            <a href="#" class="proj-link">
+              <span>Case Study</span>
+              <svg viewBox="0 0 20 20" fill="none"><path d="M4 16L16 4M16 4H7M16 4V13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </a>
           </div>
-          <a href="#" class="project-link">
-            Case Study <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 13L13 3M13 3H6M13 3V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </a>
         </div>
-      </article>
 
-      <article class="project-card reveal-card" data-index="03">
-        <div class="project-img" style="background:linear-gradient(135deg,#0a1628 0%,#1e3a5f 100%)">
-          <div class="project-img-inner">
-            <div class="chat-visual">
-              <div class="chat-bubble left"></div>
-              <div class="chat-bubble right"></div>
-              <div class="chat-bubble left small"></div>
+        <div class="proj" data-color="#001a0f">
+          <div class="proj-num">03</div>
+          <div class="proj-visual">
+            <div class="pv-chat">
+              <div class="pv-msg pv-msg--in">How can I help you today?</div>
+              <div class="pv-msg pv-msg--out">Resolve my issue with order #4821</div>
+              <div class="pv-msg pv-msg--in pv-msg--typing"><span></span><span></span><span></span></div>
             </div>
           </div>
-        </div>
-        <div class="project-info">
-          <span class="project-num">03</span>
-          <div>
-            <h3 class="project-title">24/7 AI Support Engine</h3>
-            <p class="project-desc">Enterprise-grade customer service automation with contextual memory, escalation routing and sentiment analysis built on CrewAI.</p>
-            <div class="project-tags">
-              <span class="tag">CrewAI</span>
-              <span class="tag">NLP</span>
-              <span class="tag">Enterprise</span>
+          <div class="proj-body">
+            <span class="proj-cat">Customer Service · Enterprise</span>
+            <h3 class="proj-title">24/7 AI<br />Support Engine</h3>
+            <p class="proj-text">Enterprise-grade support automation with contextual memory, escalation routing, and multi-lingual sentiment analysis. Built on CrewAI.</p>
+            <div class="proj-stack">
+              <span>CrewAI</span><span>NLP</span><span>Vector DB</span>
             </div>
+            <a href="#" class="proj-link">
+              <span>Case Study</span>
+              <svg viewBox="0 0 20 20" fill="none"><path d="M4 16L16 4M16 4H7M16 4V13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </a>
           </div>
-          <a href="#" class="project-link">
-            Case Study <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 13L13 3M13 3H6M13 3V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </a>
         </div>
-      </article>
 
-      <article class="project-card reveal-card" data-index="04">
-        <div class="project-img" style="background:linear-gradient(135deg,#1a1200 0%,#3d2b00 100%)">
-          <div class="project-img-inner">
-            <div class="doc-visual">
-              <div class="doc-line"></div>
-              <div class="doc-line short"></div>
-              <div class="doc-line"></div>
-              <div class="doc-line medium"></div>
+        <div class="proj" data-color="#1a0a1a">
+          <div class="proj-num">04</div>
+          <div class="proj-visual">
+            <div class="pv-doc">
+              <div class="pv-doc-page">
+                <div class="pv-doc-line"></div>
+                <div class="pv-doc-line pv-doc-line--hi"></div>
+                <div class="pv-doc-line"></div>
+                <div class="pv-doc-line pv-doc-line--short"></div>
+                <div class="pv-doc-line pv-doc-line--hi"></div>
+                <div class="pv-doc-line"></div>
+              </div>
+              <div class="pv-doc-badge">RISK</div>
             </div>
           </div>
-        </div>
-        <div class="project-info">
-          <span class="project-num">04</span>
-          <div>
-            <h3 class="project-title">Legal Document AI</h3>
-            <p class="project-desc">Automated contract review pipeline that highlights risk clauses, extracts obligations and generates plain-language summaries at scale.</p>
-            <div class="project-tags">
-              <span class="tag">Legal Tech</span>
-              <span class="tag">RAG</span>
-              <span class="tag">Agno</span>
+          <div class="proj-body">
+            <span class="proj-cat">Legal Tech · Automation</span>
+            <h3 class="proj-title">Legal<br />Document AI</h3>
+            <p class="proj-text">Automated contract review that flags risk clauses, extracts obligations and generates plain-language summaries — at scale and with audit trails.</p>
+            <div class="proj-stack">
+              <span>Agno</span><span>RAG</span><span>Claude API</span>
             </div>
+            <a href="#" class="proj-link">
+              <span>Case Study</span>
+              <svg viewBox="0 0 20 20" fill="none"><path d="M4 16L16 4M16 4H7M16 4V13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </a>
           </div>
-          <a href="#" class="project-link">
-            Case Study <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 13L13 3M13 3H6M13 3V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </a>
         </div>
-      </article>
 
+      </div>
+
+      <!-- Progress bar -->
+      <div class="track-progress">
+        <div class="track-bar" id="trackBar"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── STATEMENT ── -->
+  <section class="statement">
+    <div class="statement-inner">
+      <blockquote class="statement-quote">
+        <span class="sq-open">"</span>
+        The best AI isn't the most powerful —<br />
+        it's the most <em>human.</em>
+        <span class="sq-close">"</span>
+      </blockquote>
+      <span class="statement-attr">— Hadrian, on building AI products</span>
     </div>
   </section>
 
   <!-- ── ABOUT ── -->
   <section class="about" id="about">
     <div class="about-inner">
-      <div class="about-left">
-        <span class="section-tag reveal-up">About</span>
-        <h2 class="about-title reveal-up">
-          Builder.<br />Thinker.<br /><em>Maker.</em>
-        </h2>
-        <div class="about-image reveal-up">
-          <div class="image-placeholder">
-            <span>H</span>
+
+      <div class="about-visual">
+        <div class="av-frame">
+          <div class="av-photo">
+            <span class="av-initial">H</span>
+            <div class="av-overlay"></div>
           </div>
-          <div class="image-frame"></div>
+          <div class="av-corner av-corner--tl"></div>
+          <div class="av-corner av-corner--br"></div>
+        </div>
+        <div class="av-badge">
+          <div class="ab-ring"></div>
+          <div class="ab-inner">
+            <span class="ab-num" data-target="5">0</span><span>+</span>
+            <span class="ab-label">Years</span>
+          </div>
         </div>
       </div>
 
-      <div class="about-right">
-        <p class="about-body reveal-up">
-          I'm Hadrian — a creative technologist based in Malaysia obsessed with the space where artificial intelligence meets human experience.
+      <div class="about-text">
+        <span class="eyebrow">/ 02 — About</span>
+        <h2 class="about-title">
+          I build things<br />that <em>matter.</em>
+        </h2>
+        <p class="about-p">
+          I'm Hadrian — a creative technologist based in Kuala Lumpur, Malaysia. I sit at the intersection of AI systems, product design, and human experience.
         </p>
-        <p class="about-body reveal-up" style="--delay:.1s">
-          For the past 5+ years I've been shipping AI-native products, orchestrating multi-agent systems, and helping teams build the kind of software that genuinely changes how people work and think.
+        <p class="about-p">
+          For 5+ years I've been turning complex machine intelligence into products people actually want to use. From multi-agent orchestration systems to consumer AI — I care about every layer of the stack, especially the human one.
         </p>
-        <p class="about-body reveal-up" style="--delay:.2s">
-          I believe great technology should feel cinematic — purposeful, immersive, and impossible to ignore.
+        <p class="about-p">
+          When I'm not shipping code, I'm curating AI knowledge, thinking about design systems, and occasionally obsessing over cinematography.
         </p>
 
-        <div class="about-skills reveal-up" style="--delay:.3s">
-          <div class="skill-group">
-            <span class="skill-category">Frameworks</span>
-            <div class="skill-list">
-              <span class="skill-pill">LangGraph</span>
-              <span class="skill-pill">CrewAI</span>
-              <span class="skill-pill">Agno</span>
-              <span class="skill-pill">AutoGen</span>
+        <div class="about-pills">
+          <div class="pill-row">
+            <span class="pill-label">Frameworks</span>
+            <div class="pills">
+              <span>LangGraph</span><span>CrewAI</span><span>Agno</span><span>AutoGen</span>
             </div>
           </div>
-          <div class="skill-group">
-            <span class="skill-category">Stack</span>
-            <div class="skill-list">
-              <span class="skill-pill">Python</span>
-              <span class="skill-pill">TypeScript</span>
-              <span class="skill-pill">React</span>
-              <span class="skill-pill">Next.js</span>
+          <div class="pill-row">
+            <span class="pill-label">Languages</span>
+            <div class="pills">
+              <span>Python</span><span>TypeScript</span><span>SQL</span>
             </div>
           </div>
-          <div class="skill-group">
-            <span class="skill-category">Craft</span>
-            <div class="skill-list">
-              <span class="skill-pill">Product Design</span>
-              <span class="skill-pill">UX Research</span>
-              <span class="skill-pill">System Design</span>
+          <div class="pill-row">
+            <span class="pill-label">Craft</span>
+            <div class="pills">
+              <span>Product Design</span><span>UX Research</span><span>API Design</span>
             </div>
           </div>
         </div>
 
-        <a href="#contact" class="btn btn-primary reveal-up" style="--delay:.4s">Get In Touch</a>
+        <div class="about-actions">
+          <a href="#contact" class="btn-cine">
+            <span class="btn-cine-bg"></span>
+            <span class="btn-cine-text">Work With Me</span>
+            <svg class="btn-arrow" viewBox="0 0 24 24" fill="none"><path d="M5 19L19 5M19 5H9M19 5V15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </a>
+          <a href="#" class="btn-ghost-cine" download>Download CV</a>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- ── SERVICES ── -->
   <section class="services">
-    <div class="section-header">
-      <span class="section-tag reveal-up">What I Do</span>
-      <h2 class="section-title reveal-up">Expertise that<br /><em>delivers.</em></h2>
+    <div class="services-header">
+      <span class="eyebrow">/ 03 — Services</span>
+      <h2 class="services-title">What I bring<br /><em>to the table.</em></h2>
     </div>
 
-    <div class="services-grid">
-      <div class="service-card reveal-up" style="--delay:.0s">
-        <div class="service-icon">
-          <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="6" stroke="currentColor" stroke-width="1.5"/><circle cx="6" cy="8" r="3" stroke="currentColor" stroke-width="1.5"/><circle cx="26" cy="8" r="3" stroke="currentColor" stroke-width="1.5"/><circle cx="6" cy="24" r="3" stroke="currentColor" stroke-width="1.5"/><circle cx="26" cy="24" r="3" stroke="currentColor" stroke-width="1.5"/><line x1="9" y1="9" x2="13" y2="13" stroke="currentColor" stroke-width="1.5"/><line x1="23" y1="9" x2="19" y2="13" stroke="currentColor" stroke-width="1.5"/><line x1="9" y1="23" x2="13" y2="19" stroke="currentColor" stroke-width="1.5"/><line x1="23" y1="23" x2="19" y2="19" stroke="currentColor" stroke-width="1.5"/></svg>
+    <div class="services-list">
+      <div class="svc">
+        <div class="svc-top">
+          <span class="svc-num">01</span>
+          <div class="svc-icon">
+            <svg viewBox="0 0 40 40" fill="none">
+              <circle cx="20" cy="20" r="5" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="8" cy="10" r="3.5" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="32" cy="10" r="3.5" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="8" cy="30" r="3.5" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="32" cy="30" r="3.5" stroke="currentColor" stroke-width="1.5"/>
+              <line x1="11" y1="12" x2="17" y2="17" stroke="currentColor" stroke-width="1.2"/>
+              <line x1="29" y1="12" x2="23" y2="17" stroke="currentColor" stroke-width="1.2"/>
+              <line x1="11" y1="28" x2="17" y2="23" stroke="currentColor" stroke-width="1.2"/>
+              <line x1="29" y1="28" x2="23" y2="23" stroke="currentColor" stroke-width="1.2"/>
+            </svg>
+          </div>
         </div>
-        <h3 class="service-title">AI Agent Systems</h3>
-        <p class="service-desc">Design and build multi-agent architectures that solve real business problems — from orchestration to memory to tool use.</p>
+        <h3>AI Agent Systems</h3>
+        <p>Multi-agent architectures that solve real problems — orchestration, memory, tool use, and production-hardened deployment.</p>
+        <div class="svc-line"></div>
       </div>
 
-      <div class="service-card reveal-up" style="--delay:.1s">
-        <div class="service-icon">
-          <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect x="4" y="4" width="24" height="24" rx="4" stroke="currentColor" stroke-width="1.5"/><path d="M10 16h12M16 10v12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      <div class="svc">
+        <div class="svc-top">
+          <span class="svc-num">02</span>
+          <div class="svc-icon">
+            <svg viewBox="0 0 40 40" fill="none">
+              <path d="M8 20h24M8 12h16M8 28h20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
         </div>
-        <h3 class="service-title">Product Strategy</h3>
-        <p class="service-desc">Translate complex AI capabilities into clear user value. From 0→1 discovery through to scalable product roadmaps.</p>
+        <h3>Product Strategy</h3>
+        <p>Translate AI capabilities into user value. Discovery, roadmapping, and shipping — from zero to one.</p>
+        <div class="svc-line"></div>
       </div>
 
-      <div class="service-card reveal-up" style="--delay:.2s">
-        <div class="service-icon">
-          <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M6 26L16 6l10 20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 20h14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      <div class="svc">
+        <div class="svc-top">
+          <span class="svc-num">03</span>
+          <div class="svc-icon">
+            <svg viewBox="0 0 40 40" fill="none">
+              <rect x="6" y="8" width="28" height="20" rx="3" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M13 18l4 4 10-8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
         </div>
-        <h3 class="service-title">LLM Engineering</h3>
-        <p class="service-desc">Prompt engineering, RAG pipelines, fine-tuning strategies and evaluation frameworks that keep models sharp in production.</p>
+        <h3>LLM Engineering</h3>
+        <p>Prompt engineering, RAG pipelines, fine-tuning, and evaluation frameworks that keep models sharp in production.</p>
+        <div class="svc-line"></div>
       </div>
 
-      <div class="service-card reveal-up" style="--delay:.3s">
-        <div class="service-icon">
-          <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect x="3" y="8" width="26" height="16" rx="3" stroke="currentColor" stroke-width="1.5"/><path d="M10 14l3 3-3 3M16 20h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div class="svc">
+        <div class="svc-top">
+          <span class="svc-num">04</span>
+          <div class="svc-icon">
+            <svg viewBox="0 0 40 40" fill="none">
+              <polyline points="8,28 16,16 22,22 28,12 36,16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            </svg>
+          </div>
         </div>
-        <h3 class="service-title">Full-Stack Development</h3>
-        <p class="service-desc">End-to-end implementation from API design to polished UI — built fast, built right, built to scale.</p>
+        <h3>Full-Stack Build</h3>
+        <p>End-to-end implementation from API design to polished UI. Fast, correct, and built to scale from day one.</p>
+        <div class="svc-line"></div>
       </div>
     </div>
   </section>
 
   <!-- ── CONTACT ── -->
   <section class="contact" id="contact">
+    <div class="contact-bg-text" aria-hidden="true">HELLO</div>
+
     <div class="contact-inner">
-      <div class="contact-content">
-        <span class="section-tag reveal-up">Contact</span>
-        <h2 class="contact-title reveal-up">
-          Ready to build<br />something <em>bold</em>?
+      <div class="contact-left">
+        <span class="eyebrow">/ 04 — Contact</span>
+        <h2 class="contact-title">
+          Let's build<br />something<br /><em>bold.</em>
         </h2>
-        <p class="contact-sub reveal-up">
-          Whether you have a project in mind, want to collaborate, or just want to talk AI — my inbox is always open.
+        <p class="contact-sub">
+          Whether you have a project in mind, want to collaborate on AI systems, or just want to talk shop — I'm always open to a good conversation.
         </p>
-        <a href="mailto:hello@hadrian.my" class="contact-email reveal-up">
+
+        <a href="mailto:hello@hadrian.my" class="contact-email-link">
           hello@hadrian.my
-          <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 16L16 4M16 4H8M16 4V12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <svg viewBox="0 0 24 24" fill="none"><path d="M5 19L19 5M19 5H9M19 5V15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
         </a>
 
-        <div class="contact-socials reveal-up" style="--delay:.2s">
-          <a href="https://github.com/silvere27" class="social-link" target="_blank" rel="noopener">GitHub</a>
-          <a href="#" class="social-link">LinkedIn</a>
-          <a href="#" class="social-link">Twitter</a>
+        <div class="contact-socials">
+          <a href="https://github.com/silvere27" target="_blank" rel="noopener" class="cs-link">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844a9.59 9.59 0 012.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+            GitHub
+          </a>
+          <a href="#" class="cs-link">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            LinkedIn
+          </a>
+          <a href="#" class="cs-link">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.735-8.841L1.254 2.25H8.08l4.259 5.632 5.905-5.632zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            Twitter / X
+          </a>
         </div>
       </div>
 
-      <div class="contact-cta reveal-up" style="--delay:.1s">
-        <div class="cta-card">
-          <span class="cta-available">
-            <span class="available-dot"></span>Available for projects
-          </span>
-          <p class="cta-text">Currently accepting freelance & consulting engagements for Q3 2026.</p>
-          <a href="mailto:hello@hadrian.my" class="btn btn-primary" style="width:100%;justify-content:center">Start a Conversation</a>
-        </div>
+      <div class="contact-right">
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="cf-field">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="John Doe" autocomplete="off" />
+          </div>
+          <div class="cf-field">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="john@company.com" autocomplete="off" />
+          </div>
+          <div class="cf-field">
+            <label for="subject">Project Type</label>
+            <select id="subject" name="subject">
+              <option value="" disabled selected>Select a service</option>
+              <option>AI Agent Systems</option>
+              <option>Product Strategy</option>
+              <option>LLM Engineering</option>
+              <option>Full-Stack Development</option>
+              <option>Other / Collaboration</option>
+            </select>
+          </div>
+          <div class="cf-field cf-field--full">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..."></textarea>
+          </div>
+          <button type="submit" class="btn-cine cf-submit">
+            <span class="btn-cine-bg"></span>
+            <span class="btn-cine-text">Send Message</span>
+            <svg class="btn-arrow" viewBox="0 0 24 24" fill="none"><path d="M5 19L19 5M19 5H9M19 5V15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </button>
+        </form>
       </div>
     </div>
   </section>
 
   <!-- ── FOOTER ── -->
   <footer class="footer">
-    <div class="footer-inner">
-      <span class="footer-logo">H.</span>
-      <span class="footer-copy">© 2026 Hadrian · hadrian.my · Crafted with intention.</span>
-      <a href="#hero" class="footer-top">
-        Back to top
-        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 13V3M3 8l5-5 5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div class="footer-top-row">
+      <a href="#hero" class="footer-logo">H.</a>
+      <div class="footer-nav">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="mailto:hello@hadrian.my">Email</a>
+      </div>
+      <a href="#hero" class="footer-back-top">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M12 19V5M5 12l7-7 7 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </a>
+    </div>
+    <div class="footer-bottom-row">
+      <span>© 2026 Hadrian. All rights reserved.</span>
+      <span>hadrian.my</span>
+      <span>Built with intention.</span>
     </div>
   </footer>
 
