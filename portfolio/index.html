@@ -3,7 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hadrian — Creative Technologist</title>
+  <title>Hadrian — Creative Technologist · AI Systems · Kuala Lumpur</title>
+  <meta name="description" content="Hadrian is a creative technologist in Kuala Lumpur building AI-native products — multi-agent systems, LLM engineering, and product strategy." />
+  <meta name="theme-color" content="#050505" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23050505'/%3E%3Ctext x='16' y='24' font-family='Georgia,serif' font-size='22' font-weight='bold' fill='%23c9a84c' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Hadrian — Creative Technologist" />
+  <meta property="og:description" content="Building AI-native products at the edge of human experience. Multi-agent systems · LLM engineering · Product strategy." />
+  <meta property="og:url" content="https://hadrian.my" />
+  <meta name="twitter:card" content="summary" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
@@ -46,8 +54,24 @@
       <a href="mailto:hello@hadrian.my" class="nav-hire">
         <span class="hire-dot"></span>Available
       </a>
+      <button class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
     </div>
   </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mm-links">
+      <a href="#work" class="mm-link"><span class="mm-num">01</span>Work</a>
+      <a href="#about" class="mm-link"><span class="mm-num">02</span>About</a>
+      <a href="#contact" class="mm-link"><span class="mm-num">03</span>Contact</a>
+    </div>
+    <div class="mm-footer">
+      <a href="mailto:hello@hadrian.my">hello@hadrian.my</a>
+      <span>Kuala Lumpur, MY</span>
+    </div>
+  </div>
 
   <!-- ── HERO ── -->
   <section class="hero" id="hero">
@@ -126,11 +150,11 @@
 
       <!-- Floating stats -->
       <div class="stat-card stat-card--a">
-        <span class="stat-n" data-target="50">0</span><span class="stat-plus">+</span>
+        <span class="stat-row"><span class="stat-n" data-target="50">0</span><span class="stat-plus">+</span></span>
         <span class="stat-l">AI Projects</span>
       </div>
       <div class="stat-card stat-card--b">
-        <span class="stat-n" data-target="12">0</span><span class="stat-plus">+</span>
+        <span class="stat-row"><span class="stat-n" data-target="12">0</span><span class="stat-plus">+</span></span>
         <span class="stat-l">Industries</span>
       </div>
     </div>
@@ -329,7 +353,7 @@
         <div class="av-badge">
           <div class="ab-ring"></div>
           <div class="ab-inner">
-            <span class="ab-num" data-target="5">0</span><span>+</span>
+            <span class="ab-row"><span class="ab-num" data-target="5">0</span><span>+</span></span>
             <span class="ab-label">Years</span>
           </div>
         </div>
